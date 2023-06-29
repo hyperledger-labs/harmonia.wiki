@@ -16,7 +16,7 @@ We envisage two parallel streams of work initially: awareness and community buil
 There are many existing communities and groups with whom we desire to collaborate - interoperability projects, industry special interest groups, in-flight projects in need of interoperability, etc. Here, we list those whom we desire to meet in the coming weeks
 
 * Interoperability Projects (Offer to present on their calls, etc)
-* * Hyperledger Cacti
+  * Hyperledger Cacti
 * * Yui
 * * EEA Cross-chain Interop Working Group
 * * Soda?

@@ -17,16 +17,16 @@ There are many existing communities and groups with whom we desire to collaborat
 
 * Interoperability Projects (Offer to present on their calls, etc)
   * Hyperledger Cacti
-* * Yui
-* * EEA Cross-chain Interop Working Group
-* * Soda?
+  * Yui
+  * EEA Cross-chain Interop Working Group
+  * Soda?
 * Industry-specific groupings and consumers
-* * Hyperledger Financial Markets Special Interest Group
-* * Operators and users of regulated DLT networks
-* * Who else?
+  * Hyperledger Financial Markets Special Interest Group
+  * Operators and users of regulated DLT networks
+  * Who else?
 * Converse with the broader community where they meet
-* * RLN, BIS groups, etc
-* * Who else?
+  * RLN, BIS groups, etc
+  * Who else?
 
 ## Community Building
 
@@ -35,23 +35,23 @@ The core purpose of Harmonia is to create a venue for the open sharing of knowle
 At a high level, we will execute this work as follows
 
 * Capturing and synthesising knowledge
-* * Making direct contributions to the documentation repo and encouraging others to do so
-* * Actively editing, integrating and reconciling the contributed documentation
-* * Running a series of ‘workshop’ calls where contentious issues or those requiring broader discussion are surfaced. See below for sample topics
+  * Making direct contributions to the documentation repo and encouraging others to do so
+  * Actively editing, integrating and reconciling the contributed documentation
+  * Running a series of ‘workshop’ calls where contentious issues or those requiring broader discussion are surfaced. See below for sample topics
 * Sharing knowledge
-* * Blog posts
-* * Presentations to other groups
-* * Meetups?
+  * Blog posts
+  * Presentations to other groups
+  * Meetups?
 * Developing code
 
 # Work in Progress
 * R3
-* * JVM implementation of Merkle-Patricia Trie
-* * Second draft of white paper
+  * JVM implementation of Merkle-Patricia Trie
+  * Second draft of white paper
 * Adhara
-* * Clean-room implementation of solidity contracts
-* * Write-up of what the contract is doing when it inspects the contents of a Corda transaction
-* * Deterministic cancellation of a settlement… the ‘happy unhappy path'
+  * Clean-room implementation of solidity contracts
+  * Write-up of what the contract is doing when it inspects the contents of a Corda transaction
+  * Deterministic cancellation of a settlement… the ‘happy unhappy path'
 * Need a plan to bring the two pieces together… hackathon…   include externals?
 
 # Immediate To-Do List
@@ -67,11 +67,11 @@ At a high level, we will execute this work as follows
 
 # Examples of topics for technical calls
 * Options for standardising how to locate metadata (eg overarching ‘agreement ID’) in a foreign network’s data structures without compromising the ‘avoid tight binding’ principle
-* * Concrete example: EVM introspection of a Corda transaction. Some part of the standardisation could enable the inclusion of some data (eg tx reference) inside a serialised Corda transaction, so the EVM side has a single way to check a particular Corda transaction relates to a specific business agreement without needing to know anything else about its structure (and without being dependent on the contract types).  Including security discussion
+  * Concrete example: EVM introspection of a Corda transaction. Some part of the standardisation could enable the inclusion of some data (eg tx reference) inside a serialised Corda transaction, so the EVM side has a single way to check a particular Corda transaction relates to a specific business agreement without needing to know anything else about its structure (and without being dependent on the contract types).  Including security discussion
 * Joint ‘therapy’ session for the sharing of real-life war stories from those installing enterprise blockchain nodes inside corporate firewalls. 
-* * Enumeration of common non-negotiable requirements
-* * Where (and in what way) can standardisation or common components make this work easier
-* * Introduce the ‘four interface’ model (interop, HSM, network-side, bank-side)
-* * “Give business / implementer community confidence about what does and doesn’t work”?
-* * Enumerate the issues the banks are facing, constraints they face operationally and with integration to/from payment/treasury/etc systems
+  * Enumeration of common non-negotiable requirements
+  * Where (and in what way) can standardisation or common components make this work easier
+  * Introduce the ‘four interface’ model (interop, HSM, network-side, bank-side)
+  * “Give business / implementer community confidence about what does and doesn’t work”?
+  * Enumerate the issues the banks are facing, constraints they face operationally and with integration to/from payment/treasury/etc systems
 * ‘Vicarious trust’ - Introduction and evaluation of where and when it can and cannot be applied
